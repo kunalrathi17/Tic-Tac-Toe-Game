@@ -1,0 +1,90 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #0B1120;
+    text-align: center;
+}
+
+h1{
+    color: azure;
+    font-size: 5rem;
+}
+
+.container {
+    height : 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #BAE6FD;
+    padding: 25px;
+}
+
+.box {
+    height : 18vmin;
+    width: 18vmin;
+    background-color: #FDE68A;
+    border-radius: 1rem;
+    border: none;
+    font-size: 8vmin;
+    color: black;
+}
+
+.box:hover{
+    box-shadow:  0 0 1rem rgba(11, 232, 213, 0.699);
+}
+
+.reset{
+    padding: 1rem;
+    margin: 1rem;
+    border: none;
+    border-radius: 1rem;;
+    background-color: aquamarine;
+    /* font-size: larger; */
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: x-large;
+}
+.reset:hover{
+    box-shadow:  0 0 1rem rgba(11, 232, 213, 0.699);
+}
+
+h3{
+    color:goldenrod ;
+    font-size: xx-large;
+}
+
+.hide{
+    display: none;
+}
+
+.msg{
+    font-size: x-large;
+    color:white
+}
+
+.New {
+    padding: 1rem;
+    margin: 1rem;
+    border: none;
+    border-radius: 1rem;;
+    background-color: aquamarine;
+    font-size: larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.New:hover{
+    box-shadow:  0 0 1rem rgba(11, 232, 213, 0.699);
+}
